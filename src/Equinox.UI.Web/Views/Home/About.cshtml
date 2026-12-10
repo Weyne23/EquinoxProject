@@ -1,0 +1,58 @@
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<h1>Sobre o Equinox Project</h1>
+<p class="lead">
+    O Equinox é um projeto open-source de referência em .NET que mostra como construir uma aplicação
+    bem organizada, do cadastro na tela até as regras de negócio no domínio.
+</p>
+
+<h2 class="mt-4 mb-3">Funcionalidades</h2>
+<div class="row mb-4">
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Clientes</h5>
+                <p class="card-text">
+                    Cadastro, edição, consulta de detalhes e exclusão de clientes. Cada alteração fica registrada,
+                    e o histórico de um cliente pode ser consultado a qualquer momento.
+                </p>
+                <a asp-area="" asp-controller="Customer" asp-action="Index" class="card-link">Ver a lista de clientes</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">API</h5>
+                <p class="card-text">
+                    Os mesmos casos de uso do site expostos por uma Web API protegida por autenticação,
+                    com documentação interativa no Swagger.
+                </p>
+                <a href="https://localhost:5001/swagger" target="_blank" class="card-link">Abrir a documentação da API</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Identity</h5>
+                <p class="card-text">
+                    Registro e login de usuários, com permissões por claims que definem quem pode
+                    criar, editar ou excluir clientes.
+                </p>
+                <a asp-area="Identity" asp-page="/Account/Login" class="card-link">Ir para o login</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<h2 class="mb-3">Como funciona por dentro</h2>
+<ul>
+    <li><strong>DDD em camadas</strong>: apresentação, aplicação, domínio e infraestrutura separados.</li>
+    <li><strong>CQRS com MediatR</strong>: comandos e consultas tratados separadamente.</li>
+    <li><strong>Validação com FluentValidation</strong>: as regras de negócio ficam no domínio.</li>
+    <li><strong>Event Sourcing</strong>: os eventos de cada cliente são guardados e formam o histórico.</li>
+    <li><strong>EF Core</strong>: persistência dos dados e do armazenamento de eventos.</li>
+</ul>
